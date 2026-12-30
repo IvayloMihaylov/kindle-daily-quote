@@ -1,0 +1,21 @@
+services:
+  kindle-quotes:
+    build:
+      # Full path, so it also works when pasted into Container Station.
+      context: /share/Container/kindle-quotes
+    image: kindle-quotes:latest
+    container_name: kindle-quotes
+    restart: unless-stopped
+    ports:
+      - "8085:8085"
+    environment:
+      TZ: Europe/London
+      # Auto-refresh in seconds. Set to "0" to switch it off.
+      REFRESH_SECONDS: "3600"
+    volumes:
+      - /share/Container/kindle-quotes/data:/app/data
+    mem_limit: 64m
+    cpus: 0.25
+    read_only: true
+    security_opt:
+      - no-new-privileges:true

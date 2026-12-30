@@ -1,0 +1,47 @@
+# Made while the app runs
+data/daily-state.json
+data/daily-state.json.tmp
+__pycache__/
+*.pyc
+
+# Working files and local copies
+work/
+*backup*
+*.zip
+*.log
+
+# System and editor junk
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+
+# AI-tool settings
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.codex/
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.gemini/
+GEMINI.md
+.aider*
+.continue/
+.perplexity/
+.mcp.json
+.github/copilot-instructions.md

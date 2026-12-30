@@ -1,0 +1,3 @@
+# The app uses only Python's standard library.
+# tzdata supplies the Europe/London clock-change rules on slim images.
+tzdata
